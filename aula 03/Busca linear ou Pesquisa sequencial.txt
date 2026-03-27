@@ -1,0 +1,26 @@
+	Busca linear ou Pesquisa sequencial.    
+
+	A função percorre a lista de clientes comparando cada nome com o nome procurado. Esse método é conhecido como Busca Linear.
+
+	Se o nome for encontrado, a função retorna o índice onde ele está na lista.
+
+Se o programa chegar ao final da lista sem encontrar o nome, retorna -1, indicando que o cliente não está cadastrado.
+
+	Esse tipo de busca é comum em listas não ordenadas, pois verifica os elementos um por um até encontrar o valor ou terminar a lista.
+
+-	Principais características
+
+Complexidade de tempo: O(n)
+
+Complexidade de espaço: O(1)
+
+-	Tipo de estrutura: Vetores, listas e outras coleções lineares
+
+-	Aplicação típica: Conjuntos pequenos ou dados não ordenados
+
+-	Funcionamento
+
+O algoritmo compara o elemento procurado com cada item da lista na ordem em que aparecem. Caso haja correspondência, retorna a posição do item; caso contrário, conclui que o elemento não está presente. Por ser uma varredura completa, o desempenho piora proporcionalmente ao tamanho da coleção.
+
+-	Vantagens e limitações
+A principal vantagem da busca linear é sua simplicidade de implementação e ausência de requisitos quanto à ordenação dos dados. Por outro lado, ela é ineficiente em grandes conjuntos, especialmente quando comparada a métodos como a busca binária, que requer dados ordenados, mas opera em tempo O(log n).
